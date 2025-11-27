@@ -1,1 +1,77 @@
 /* Start coding here */
+/* Start coding here */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  border: 0;
+}
+
+html {
+  font-size: 16px;
+  font-family: "Sarabun", sans-serif;
+}
+
+nav {
+  background-color: lightblue;
+  height: 100px;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+}
+
+nav h1 {
+  margin-left: 50px;
+  color: rgb(45, 97, 146);
+}
+
+.container-cafe {
+  height: 100%;
+  width: 40%;
+  margin: 50px;
+  padding: 25px;
+  border: 5px solid rgb(45, 97, 146);
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(222, 247, 255);
+}
+
+.container-cafe .cafe-header {
+  color: rgb(45, 97, 146);
+}
+
+.cafe-image img {
+  height: 50%;
+  width: 80%;
+  margin-top: 40px;
+}
+
+.cafe-detail {
+  margin-top: 50px;
+  color: steelblue;
+}
+
+.container-travel {
+  height: 100%;
+  width: 40%;
+  margin: 50px;
+  padding: 25px;
+  border: 5px solid rgb(45, 97, 146);
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(222, 247, 255);
+}
+
+.travel-header {
+  color: rgb(45, 97, 146);
+}
+
+.travel-image img {
+  height: 50%;
+  width: 80%;
+  margin-top: 40px;
+}
+
+.travel-detail {
+  margin-top: 50px;
+  color: steelblue;
+}
