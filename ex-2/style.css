@@ -1,1 +1,32 @@
 /* Start coding here */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  border: 16px solid lightgray;
+  box-shadow: inset 0 0 0 16px black;
+}
+
+.inner-border {
+  width: 100%;
+  background-color: khaki;
+  margin: 16px;
+  border: 24px solid crimson;
+}
+
+h1 {
+  text-align: center;
+  margin: 30px;
+  font-size: 4.5rem;
+}
