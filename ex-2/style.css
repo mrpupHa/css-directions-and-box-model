@@ -1,1 +1,24 @@
-/* Start coding here */
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.title {
+    font-size: 72px;
+    text-align: center;
+}
+
+.inner {
+    box-sizing: border-box;
+    height: 100vh;
+    
+    background-color: khaki;
+    border: 24px solid crimson;
+}
+
+.outer {
+    height: 100vh;
+    padding: 16px;
+    background-color: black;
+    border: 16px solid lightgray
+}
