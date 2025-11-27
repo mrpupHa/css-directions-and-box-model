@@ -1,5 +1,5 @@
 /* Start coding here */
-html{
+html, body {
     margin: 0px;
     padding: 0px;
 }
@@ -8,15 +8,12 @@ html{
     box-sizing: border-box;
 }
 
-body {
-    margin: 0;
-}
-
 header{
     background-color: #92AABD;
     display: flex;
     align-items: center;
     height: 120px;
+    width: 100%;
 }
 
 .header-text{
@@ -39,8 +36,7 @@ header{
     background-color: #E4E9ED;
     border: 3px solid #183B56;
     margin-top: 50px;
-    max-width: 536px;
-    height: 321px;
+    width: 30%;
 }
 
 .inside-box{
@@ -60,16 +56,15 @@ header{
 }
 
 .content-image{
-    width: 404.75px;
-    height: 120px;
+    width: 80% ;
     margin-top: 18px;
-    object-fit: cover;
 }
 
 .content-text{
     font-size: 16px;
-    font-family: Redacted Script, cursive;
+    font-family: Redacted Script;
+    font-style: normal;
     font-weight: 400;
     color: #183B56;
-    width: 488px;
+    width: 90%;
 }
