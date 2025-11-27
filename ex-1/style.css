@@ -1,1 +1,23 @@
-/* Start coding here */
+header {
+    width: 100vw;
+    padding: 15px;
+    height: auto;
+    background-color: aqua;
+}
+
+
+
+div {
+    border: 3px solid orange;
+    width: 40vw;
+    height: auto;
+    padding: 15px;
+    margin-top: 30px;
+    margin-left: 30px;
+    margin-bottom: 30px;
+    background-color: cadetblue;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+  }
